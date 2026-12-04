@@ -14,18 +14,21 @@ _____
 
 **Screens:**
 
-- Screen 1: Connect financial data (required)
-- Action: Connect a bank account or upload a transaction file.
-- They see: A confirmation that the data imported, with the accounts and transaction period found.
-- Screen 2: Choose accounts (required)
-- Action: Confirm which business accounts to include.
-- They see: A combined cash balance and a summary of the imported transactions.
-- Screen 4: Check forecast inputs (required)
-- Action: Confirm the recurring income and expenses FinWise identified, editing only what’s incorrect.
-- They see: The expected cash coming in and going out over the forecast period.
-- Screen 5: View the cash-flow forecast ( Aha moment)
-- Action: Review the projected cash balance and its lowest point.
-- They see: A clear answer to “Will I have enough cash for upcoming expenses?” For example: “Your projected lowest balance is [amount] on [date],” with the main items affecting it.
+- **Screen 1:** Connect financial data (required)
+- **Action:** Connect a bank account or upload a transaction file.
+- **They see:** A confirmation that the data imported, with the accounts and transaction period found.
+- 
+- **Screen 2:** Choose accounts (required)
+- **Action:** Confirm which business accounts to include.
+- **They see:** A combined cash balance and a summary of the imported transactions.
+-
+- **Screen 4:** Check forecast inputs (required)
+- **Action:** Confirm the recurring income and expenses FinWise identified, editing only what’s incorrect.
+- **They see:** The expected cash coming in and going out over the forecast period.
+-
+- **Screen 5:** View the cash-flow forecast ( Aha moment)
+- **Action:** Review the projected cash balance and its lowest point.
+- **They see:** A clear answer to “Will I have enough cash for upcoming expenses?” For example: “Your projected lowest balance is [amount] on [date],” with the main items affecting it.
 
 _(no link added yet)_
 
